@@ -1,0 +1,29 @@
+---
+title: "Message board"
+---
+
+```{=html}
+<p id="status" role="status" class="text-danger"></p>
+
+<form id="auth-form" class="mb-4" hidden>
+  <p>Log in or sign up to post.</p>
+  <input class="form-control mb-2" type="email" id="email" placeholder="Email" autocomplete="email" required>
+  <input class="form-control mb-2" type="password" id="password" placeholder="Password (at least 6 characters)" autocomplete="current-password" minlength="6" required>
+  <button class="btn btn-primary" type="submit" value="login">Log in</button>
+  <button class="btn btn-outline-primary" type="submit" value="signup">Sign up</button>
+</form>
+
+<div id="member" class="mb-4" hidden>
+  <p>Logged in as <strong id="who"></strong>
+    <button class="btn btn-sm btn-outline-secondary" id="logout" type="button">Log out</button></p>
+  <form id="post-form">
+    <input class="form-control mb-2" id="name" placeholder="Choose a display name (public, cannot be changed)" maxlength="40" required>
+    <textarea class="form-control mb-2" id="body" placeholder="Your message" maxlength="1000" required></textarea>
+    <button class="btn btn-primary" type="submit">Post</button>
+  </form>
+</div>
+
+<ul id="messages" class="list-group"></ul>
+
+<script type="module" src="app.js"></script>
+```
